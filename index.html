@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sleepgraph — iPhone ve Apple Watch uyku takibi</title>
+<meta name="description" content="Gecende ne olduğunu sade bir grafikle gör: uyku puanı, evreler, akıllı alarm ve gece sesleri. Verilerin cihazında kalır.">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="./"><img src="img/icon.png" alt="">sleepgraph</a>
+    <nav><a href="#gizlilik">Gizlilik</a><a href="#destek">Destek</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1>Gecende ne olduğunu sabah tek bakışta gör</h1>
+      <p>Apple Watch'unla uyu, sleepgraph uyku evrelerini, nabzını ve nefesini sade bir grafikte toplasın. Saatin seni hafif uykuda uyandırsın.</p>
+      <a class="badge" href="#">App Store'da yakında</a>
+      <span class="note">iPhone ve Apple Watch için · Türkçe</span>
+    </div>
+    <div class="visual" aria-label="Örnek uyku grafiği">
+      <img src="img/mascot.png" alt="sleepgraph denizanası">
+      <div class="score">Dün gece<b>84</b>7 sa 22 dk uyku</div>
+      <svg viewBox="0 0 400 140" role="img" aria-label="Uyku evreleri">
+        <g stroke="rgba(242,244,250,0.08)">
+          <line x1="0" y1="20" x2="400" y2="20"/><line x1="0" y1="55" x2="400" y2="55"/>
+          <line x1="0" y1="90" x2="400" y2="90"/><line x1="0" y1="125" x2="400" y2="125"/>
+        </g>
+        <path d="M0 20 H14 V90 H40 V125 H82 V90 H120 V55 H140 V90 H168 V125 H196 V90 H232 V55 H262 V90 H290 V20 H296 V90 H330 V55 H368 V90 H388 V20 H400"
+              fill="none" stroke="url(#g)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f59e0b"/><stop offset="0.3" stop-color="#4fd1ff"/>
+            <stop offset="0.6" stop-color="#5b7cfa"/><stop offset="1" stop-color="#8b5cf6"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <div class="legend">
+        <span><i style="background:#f59e0b"></i>Uyanık</span><span><i style="background:#4fd1ff"></i>REM</span>
+        <span><i style="background:#5b7cfa"></i>Hafif</span><span><i style="background:#8b5cf6"></i>Derin</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature"><h3>Uyku puanı</h3><p>Süre, evreler, düzen ve nabızdan çıkan, nedenini açıklayan 100 üzerinden puan.</p></div>
+    <div class="feature"><h3>Akıllı alarm</h3><p>Saatin, seçtiğin aralıkta hafif uykudayken titreşimle uyandırır. iPhone yedek alarm olur.</p></div>
+    <div class="feature"><h3>Gece sesleri</h3><p>Horlama, öksürük ve uykuda konuşma telefonunda tanınır; ses hiçbir yere gitmez.</p></div>
+    <div class="feature"><h3>Uyku sesleri</h3><p>Yağmur, okyanus ve beyaz gürültü; zamanlayıcıyla kendiliğinden kısılır.</p></div>
+    <div class="feature"><h3>Analizler</h3><p>Son geceni haftanla, ayınla karşılaştır. Nabız, nefes, bilek ısısı eğilimleri.</p></div>
+    <div class="feature"><h3>Denizanan</h3><p>Düzenli uyudukça parlayan, ceza vermeyen küçük bir arkadaş.</p></div>
+  </section>
+
+  <section class="privacy" id="gizlilik">
+    <h2>Verilerin sende kalır</h2>
+    <div>
+      <p>sleepgraph'ın hesabı, sunucusu, reklamı ve analitiği yok. Sağlık verilerin yalnızca telefonunda ve saatinde işlenir; biz hiçbirini görmeyiz.</p>
+      <p><a href="gizlilik.html">Gizlilik politikasının tamamı</a></p>
+    </div>
+  </section>
+
+  <section class="privacy" id="destek">
+    <h2>Destek</h2>
+    <div>
+      <p>Bir sorun ya da önerin mi var? Bize yaz, en kısa sürede dönelim.</p>
+      <p><a href="mailto:munir@zoladijital.com">munir@zoladijital.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 sleepgraph · Tıbbi bir cihaz değildir.</span>
+    <span><a href="gizlilik.html">Gizlilik</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Kullanım Koşulları</a></span>
+  </div>
+</footer>
+</body>
+</html>
